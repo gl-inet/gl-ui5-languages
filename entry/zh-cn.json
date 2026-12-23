@@ -1,0 +1,8 @@
+{
+  "entry": {
+    "loading": "正在启动",
+    "failed": "初始化失败",
+    "failedDescription": "无法完成应用初始化，请重试。",
+    "retry": "重试"
+  }
+}
